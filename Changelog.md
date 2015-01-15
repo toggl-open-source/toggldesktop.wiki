@@ -1,0 +1,1 @@
+This will be the changelog of the Desktop app. We'll update it when we push builds from beta to stable channel. The changelog will include a bullet list of changes since previous stable build and direct download links to the stable build.
