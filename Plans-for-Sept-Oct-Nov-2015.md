@@ -3,15 +3,15 @@
 ##### _indrek_
 - Add development plans to Github ( Release times into GITHUB Wiki )
 - Public release log page
-- Show users when the releases will be live
-- Improved Buildbot notifications. ( Maybe only success notification )
+- Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
+- Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)
 - Everyone has access to all buildbots
 - Buildbots should have VNC and SSH access
 
 ##### _tanel_
 - Release a new Linux stable with Tray icon
-- Releases to Github
-- Assets machine cleanup script
+- Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503)
+- Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)
 
 ##### _paul_
 - Performance measuring and improvements (win)
@@ -36,12 +36,13 @@
 ## November
 
 ##### _indrek_
-- TryBots separate from buildbots. Search service that provides VM-s for all 3 platforms
-- Footer bar [syncing indicator, un-synced entries number] (osx)
+- TryBots separate from buildbots. 
+Search service that provides VM-s for all 3 platforms. [#1504](https://github.com/toggl/toggldesktop/issues/1504)
+- Footer bar (syncing indicator, un-synced entries number) (osx)
 - Improved help from inside the app. (when typing to feedback form) (osx)
 
 ##### _tanel_
-- Osx Footer bar - syncing indicator, un-synced entries number
+- Footer bar (syncing indicator, un-synced entries number) (osx)
 - First user experience prototype on osx. (introducing desktop specific features for new users)
 
 ##### _paul_
