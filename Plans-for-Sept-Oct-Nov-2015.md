@@ -9,13 +9,13 @@
 - Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)
 
 ##### _tanel_
-- Release a new Linux stable with Tray icon
+- Release a new Linux stable with Tray icon [#1507](https://github.com/toggl/toggldesktop/issues/1507)
 - Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503) and [#1346](https://github.com/toggl/toggldesktop/issues/1346)
 - Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)
 
 ##### _paul_
-- Performance measuring and improvements (win)
-- Converting the window to WPF (win)
+- Performance measuring and improvements (win) [#1471] (https://github.com/toggl/toggldesktop/issues/1471)
+- Converting the window to WPF (win) [#1508](https://github.com/toggl/toggldesktop/issues/1508)
 - Keyboard support (win) [#1314](https://github.com/toggl/toggldesktop/issues/1314)
 
 ## October
