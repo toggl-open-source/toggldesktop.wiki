@@ -15,6 +15,7 @@
 
 ##### _paul_
 - Performance measuring and improvements (win)
+- Converting the window to WPF (win)
 - Keyboard support (win) [#1314](https://github.com/toggl/toggldesktop/issues/1314)
 
 ## October
