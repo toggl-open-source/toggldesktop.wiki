@@ -4,13 +4,13 @@
 - Add development plans to Github
 - Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)
 - Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
-- Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)
+~~- Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)~~
 - Everyone has access to all buildbots
 - Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)
 
 ##### _tanel_
 - Release a new Linux stable with Tray icon [#1507](https://github.com/toggl/toggldesktop/issues/1507)
-- Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503) and [#1346](https://github.com/toggl/toggldesktop/issues/1346)
+- Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503) and ~~[#1346](https://github.com/toggl/toggldesktop/issues/1346)~~
 - Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)
 
 ##### _paul_
