@@ -1,8 +1,8 @@
 ## September
 
 ##### _indrek_
-- Add development plans to Github ( Release times into GITHUB Wiki )
-- Public release log page
+- Add development plans to Github
+- Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)
 - Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
 - Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)
 - Everyone has access to all buildbots
@@ -25,10 +25,10 @@
 - Look for Testing outsourcing
 
 ##### _tanel_
-- Timeline UI Prototype
+- Timeline UI Prototype [#1428](https://github.com/toggl/toggldesktop/issues/1428)
 
 ##### _paul_
-- Autoracker UI (win)
+- Autoracker UI (win) [#1428](https://github.com/toggl/toggldesktop/issues/1428)
 - Un-synced entries number display (win)
 - Syncing indicator (win)
 
