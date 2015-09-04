@@ -2,6 +2,7 @@
 
 ##### _indrek_
 - ~~Add development plans to Github~~
+- [ ] Checking updater and uninstaller functionality (win)
 - Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)
 - Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
 - ~~Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)~~
