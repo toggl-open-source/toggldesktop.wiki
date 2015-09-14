@@ -10,7 +10,7 @@
 - Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)
 
 ##### _tanel_
-- Release a new Linux stable with Tray icon [#1507](https://github.com/toggl/toggldesktop/issues/1507)
+- ~~Release a new Linux stable with Tray icon [#1507](https://github.com/toggl/toggldesktop/issues/1507)~~
 - Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503) and ~~[#1346](https://github.com/toggl/toggldesktop/issues/1346)~~
 - Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)
 
