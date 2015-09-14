@@ -3,10 +3,10 @@
 ##### _indrek_
 - ~~Add development plans to Github~~
 - Checking updater and uninstaller functionality (win) [#1504](https://github.com/toggl/toggldesktop/issues/1504)
-- Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)
+- ~~Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)~~
 - Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
 - ~~Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)~~
-- Everyone has access to all buildbots
+- ~~Everyone has access to all buildbots~~
 - Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)
 
 ##### _tanel_
