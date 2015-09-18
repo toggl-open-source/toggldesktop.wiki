@@ -2,7 +2,7 @@
 
 ##### _indrek_
 - ~~Add development plans to Github~~
-- Checking updater and uninstaller functionality (win) [#1504](https://github.com/toggl/toggldesktop/issues/1504)
+- Checking updater and uninstaller functionality (win) [#1490](https://github.com/toggl/toggldesktop/issues/1490) and [#1504](https://github.com/toggl/toggldesktop/issues/1504)
 - ~~Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)~~
 - Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
 - ~~Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)~~
@@ -50,7 +50,6 @@ Search service that provides VM-s for all 3 platforms. [#1504](https://github.co
 
 ##### _paul_
 - Windows AppStore
-
 
 
 
