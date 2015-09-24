@@ -1,4 +1,4 @@
-Welcome to the Toggl Desktop wiki!
+Welcome to the Toggl Desktop wiki page!
 
 Here we will share development roadmap(s) of Toggl Desktop
 
