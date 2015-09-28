@@ -4,7 +4,7 @@
 - ~~Add development plans to Github~~
 - Checking updater and uninstaller functionality (win) [#1490](https://github.com/toggl/toggldesktop/issues/1490) and [#1504](https://github.com/toggl/toggldesktop/issues/1504)
 - ~~Public release log page [#1390](https://github.com/toggl/toggldesktop/issues/1390) and [#1391](https://github.com/toggl/toggldesktop/issues/1391)~~
-- Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)
+- ~~Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)~~
 - ~~Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)~~
 - ~~Everyone has access to all buildbots~~
 - Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)
@@ -15,7 +15,7 @@
 - Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)
 
 ##### _paul_
-- Performance measuring and improvements (win) [#1471] (https://github.com/toggl/toggldesktop/issues/1471)
+- ~~Performance measuring and improvements (win) [#1471] (https://github.com/toggl/toggldesktop/issues/1471)~~
 - ~~Converting the window to WPF (win) [#1508](https://github.com/toggl/toggldesktop/issues/1508)~~
 - ~~Keyboard support (win) [#1314](https://github.com/toggl/toggldesktop/issues/1314)~~
 
@@ -31,8 +31,8 @@
 
 ##### _paul_
 - Autoracker UI (win) [#1428](https://github.com/toggl/toggldesktop/issues/1428)
-- Un-synced entries number display (win)
-- Syncing indicator (win) [#1190](https://github.com/toggl/toggldesktop/issues/1190)
+- ~~Un-synced entries number display (win)~~
+- ~~Syncing indicator (win) [#1190](https://github.com/toggl/toggldesktop/issues/1190)~~
 - Online state indicator (win) [#1093](https://github.com/toggl/toggldesktop/issues/1093)
 
 
