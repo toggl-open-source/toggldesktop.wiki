@@ -30,10 +30,10 @@
 - Timeline UI Prototype [#1428](https://github.com/toggl/toggldesktop/issues/1428)
 
 ##### _paul_
-- Autoracker UI (win) [#1428](https://github.com/toggl/toggldesktop/issues/1428)
+- ~~Autoracker UI (win) [#1428](https://github.com/toggl/toggldesktop/issues/1428)~~
 - ~~Un-synced entries number display (win)~~
 - ~~Syncing indicator (win) [#1190](https://github.com/toggl/toggldesktop/issues/1190)~~
-- Online state indicator (win) [#1093](https://github.com/toggl/toggldesktop/issues/1093)
+- ~~Online state indicator (win) [#1093](https://github.com/toggl/toggldesktop/issues/1093)~~
 
 
 ## November
