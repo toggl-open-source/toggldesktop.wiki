@@ -49,7 +49,7 @@ Search service that provides VM-s for all 3 platforms. [#1504](https://github.co
 - First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
 ##### _paul_
-- Windows AppStore #1541
+- Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)
 
 
 
