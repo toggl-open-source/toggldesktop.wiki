@@ -7,7 +7,7 @@
 - ~~Show users when the releases will be live [#1502](https://github.com/toggl/toggldesktop/issues/1502)~~
 - ~~Improved Buildbot notifications. [#1429](https://github.com/toggl/toggldesktop/issues/1429)~~
 - ~~Everyone has access to all buildbots~~
-- Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)
+- ~~Deadline for 7.1.x deprecation [#1345](https://github.com/toggl/toggldesktop/issues/1345) and [#1318](https://github.com/toggl/toggldesktop/issues/1318)~~
 
 ##### _tanel_
 - ~~Release a new Linux stable with Tray icon [#1507](https://github.com/toggl/toggldesktop/issues/1507)~~
@@ -22,6 +22,7 @@
 ## October
 
 ##### _indrek_
+- ~~Windows installer updates~~
 - Metrics (KPI) to the Dashboard
 - Visualize used settings from users to dashboard
 - Look for Testing outsourcing
@@ -39,8 +40,7 @@
 ## November
 
 ##### _indrek_
-- TryBots separate from buildbots. 
-Search service that provides VM-s for all 3 platforms. [#1504](https://github.com/toggl/toggldesktop/issues/1504)
+- TryBots separate from buildbots (Create different VM-s). [#1504](https://github.com/toggl/toggldesktop/issues/1504)
 - Footer bar (syncing indicator, un-synced entries number) (osx) [#1190](https://github.com/toggl/toggldesktop/issues/1190)
 - Improved help from inside the app. (when typing to feedback form) (osx)
 
@@ -50,6 +50,5 @@ Search service that provides VM-s for all 3 platforms. [#1504](https://github.co
 
 ##### _paul_
 - Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)
-
 
 
