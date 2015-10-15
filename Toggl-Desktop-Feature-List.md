@@ -31,7 +31,7 @@
 
 * **`osx/win`** Moving in listing with keyboard
 * **`osx/win`** Deleting entries with keyboard
-* Billable and Tags icon
+* **`osx/win/linux`** Billable and Tags icon
 * **`osx/win/linux`** Show project name in color
 * **`osx/win/linux`** Tooltips
 * **`osx/win/linux`** Show start-stop time in duration tooltip
