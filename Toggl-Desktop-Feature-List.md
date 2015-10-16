@@ -1,31 +1,31 @@
 ## General
 
-* **`osx/win/linux`**  Global keyboard shortcuts
+* **`osx/win`** Global keyboard shortcuts
 * **`osx/win/linux`** Keyboard shortcuts to start/stop/continue
-* **`osx/win`**  Keyboard keys to move around the app
-* **`osx/win/linux`**  Send feedback while not logged in
-* **`osx/win/linux`**  Show full error message in tooltip
-* **`osx/win`**  Manual mode
-* **`osx/win/linux`**  Reports link
-* **`win`**  Toggl icon in header opens up toggl.com
-* **`osx/win/linux`**  Show logged in account in tray icon menu/menubar icon menu
+* **`osx/win`** Keyboard keys to move around the app
+* **`osx/win/"linux"`** Send feedback while not logged in
+* **`osx/win/linux`** Show full error message in tooltip
+* **`osx/win`** Manual mode
+* **`osx/win/linux`** Reports link
+* **`win`** Toggl icon in header opens up toggl.com
+* **`osx/win/linux`** Show logged in account in tray icon menu/menubar icon menu
 * **`osx`** Show timer in menubar
-* **`osx/win/linux`** Tray/Menu bar icon
+* **`osx/win/"linux"`** Tray/Menu bar icon
 
 ## Login view
 
-* **`osx/win/linux`**  Login
-* **`osx/win/linux`**  Google Login
-* **`osx/win/linux`**  Sign up
+* **`osx/win/linux`** Login
+* **`osx/win/linux`** Google Login
+* **`osx/win/linux`** Sign up
  
 ## Main view
 
 ### Timer
 
-* **`osx/win/linux`**  Autocomplete dropdown
-* **`win`**  Grouping in autocomplete
+* **`osx/win/linux`** Autocomplete dropdown
+* **`win`** Grouping in autocomplete
 * **`osx/win`** Delete selected project with 'x'
-* **`osx/win`**  Billable and Tags icon
+* **`osx/win`** Billable and Tags icon
 
 ### Time entry listing
 
@@ -45,31 +45,32 @@
 
 ### Add tags
 
-* **`osx/win`** Delete entries with keyboard
+* **`osx/win`** Add new tags
+* **`osx/win`** Delete tags entries with keyboard
 
 ## Preferences view
 
 * **`osx/win`** Tabbed view
-* **`osx/win`** Record timeline
-* **`osx/win`** Idle detection
+* **`osx/win/linux`** Record timeline
+* **`osx/win/linux`** Idle detection
 * **`osx`** Default project
 * **`osx/win`** On top of other windows
 * **`osx/win/linux`** Proxy settings
 * **`osx/win`** Use system Proxy
 * **`osx/win`** Autotracker
 * **`osx/win/linux`** Tracking reminder
-* **`osx/win/linux`** Tracking reminder days and hours selection
+* **`osx/win`** Tracking reminder days and hours selection
 
 
 ## About view
 
-* **`osx/win/linux`** Show link to github repo
+* **`osx/win`** Show link to github repo
 * **`osx/win`** Show link to changelog
-* **`osx/win`** Show Downloading status (Started/Finished)
+* **`osx/win/linux`** Show Downloading status (Started/Finished)
 * **`osx/win/linux`** Channel select
 
 ## Feedback view
 
 * **`osx/win/linux`** Send log files with feedback
-* **`osx/win/linux`** Send feedback while not logged in
+* **`osx/win/"linux"`** Send feedback while not logged in
 * **`osx/win/linux`** Add attachment to feedback
