@@ -11,6 +11,8 @@
 * **`osx/win/linux`** Show logged in account in tray icon menu/menubar icon menu
 * **`osx`** Show timer in menubar
 * **`osx/win/"linux"`** Tray/Menu bar icon
+* **`win`** Syncing indicator
+* **`win`** Show number of Un-synced entries
 
 ## Login view
 
