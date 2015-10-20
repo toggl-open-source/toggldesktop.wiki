@@ -27,7 +27,7 @@
 - Visualise used settings from users to dashboard
 
 ##### _tanel_
-- Timeline UI Prototype [#1428](https://github.com/toggl/toggldesktop/issues/1428)
+- Timeline UI Prototype [#1425](https://github.com/toggl/toggldesktop/issues/1425)
 
 ##### _paul_
 - ~~Autoracker UI (win) [#1428](https://github.com/toggl/toggldesktop/issues/1428)~~
