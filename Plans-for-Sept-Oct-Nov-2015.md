@@ -11,8 +11,8 @@
 
 ##### _tanel_
 - ~~Release a new Linux stable with Tray icon [#1507](https://github.com/toggl/toggldesktop/issues/1507)~~
-- Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503) and ~~[#1346](https://github.com/toggl/toggldesktop/issues/1346)~~
-- Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)
+- ~~Releases to Github [#1503](https://github.com/toggl/toggldesktop/issues/1503) and [#1346](https://github.com/toggl/toggldesktop/issues/1346)~~
+- ~~Assets machine cleanup script [#1454](https://github.com/toggl/toggldesktop/issues/1454)~~
 
 ##### _paul_
 - ~~Performance measuring and improvements (win) [#1471] (https://github.com/toggl/toggldesktop/issues/1471)~~
@@ -23,7 +23,7 @@
 
 ##### _indrek_
 - ~~Windows installer updates~~
-- Metrics (KPI) to the Dashboard
+- ~~Metrics (KPI) to the Dashboard~~
 - Visualise used settings from users to dashboard
 
 ##### _tanel_
@@ -48,6 +48,6 @@
 - First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
 ##### _paul_
-- Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)
+- (wontfix)~~Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)~~
 
 
