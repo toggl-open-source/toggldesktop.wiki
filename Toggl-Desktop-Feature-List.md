@@ -13,6 +13,7 @@
 * **`osx/win/"linux"`** Tray/Menu bar icon
 * **`win`** Syncing indicator
 * **`win`** Show number of Un-synced entries
+!!* **`osx/win/linux`** Offline login (if user has logged in at least once while online)
 
 ## Login view
 
