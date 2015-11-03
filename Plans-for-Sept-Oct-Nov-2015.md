@@ -49,5 +49,7 @@
 
 ##### _paul_
 - (wontfix)~~Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)~~
+- First user experience prototype on windows. (introducing desktop specific features for new users)
+- Improved help from inside the app. (when typing to feedback form) (win)
 
 
