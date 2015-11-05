@@ -10,10 +10,11 @@
 * **`win`** Toggl icon in header opens up toggl.com
 * **`osx/win/linux`** Show logged in account in tray icon menu/menubar icon menu
 * **`osx`** Show timer in menubar
-* **`osx/win/"linux"`** Tray/Menu bar icon
+* **`osx/win/linux`** Tray/Menu bar icon
 * **`win`** Syncing indicator
 * **`win`** Show number of Un-synced entries
 * !!**`osx/win/linux`** Offline login (if user has logged in at least once while online)
+* **``** First user tutorial
 
 ## Login view
 
@@ -38,6 +39,7 @@
 * **`osx/win/linux`** Show project name in color
 * **`osx/win/linux`** Tooltips
 * **`osx/win/linux`** Show start-stop time in duration tooltip
+* **``** Show which entries have not synced
 
 ## Edit view
 
@@ -45,6 +47,7 @@
 
 * **`osx/win`** Add client
 * **`osx/win`** Select workspace
+* **``** Select color when adding project
 
 ### Add tags
 
@@ -71,6 +74,7 @@
 * **`osx/win`** Show link to changelog
 * **`osx/win/linux`** Show Downloading status (Started/Finished)
 * **`osx/win/linux`** Channel select
+* **`win`** Show notification and "Restart" button when update is downloaded and ready to be installed
 
 ## Feedback view
 
