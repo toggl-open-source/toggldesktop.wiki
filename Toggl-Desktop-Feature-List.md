@@ -14,7 +14,8 @@
 * **`win`** Syncing indicator
 * **`win`** Show number of Un-synced entries
 * !!**`osx/win/linux`** Offline login (if user has logged in at least once while online)
-* **``** First user tutorial
+* **`osx/win`** Paste starts entry with clipboard text
+* **`win`** First user tutorial
 
 ## Login view
 
@@ -47,7 +48,7 @@
 
 * **`osx/win`** Add client
 * **`osx/win`** Select workspace
-* **``** Select color when adding project
+* **`win`** Select color when adding project
 
 ### Add tags
 
