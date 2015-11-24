@@ -24,10 +24,10 @@
 ##### _indrek_
 - ~~Windows installer updates~~
 - ~~Metrics (KPI) to the Dashboard~~
-- Visualise used settings from users to dashboard
+- _InProgress_ ~~Visualise used settings from users to dashboard~~
 
 ##### _tanel_
-- Timeline UI Prototype [#1425](https://github.com/toggl/toggldesktop/issues/1425)
+- _InProgress_ ~~Timeline UI Prototype~~ [#1425](https://github.com/toggl/toggldesktop/issues/1425)
 
 ##### _paul_
 - ~~Autoracker UI (win) [#1428](https://github.com/toggl/toggldesktop/issues/1428)~~
@@ -39,17 +39,16 @@
 ## November
 
 ##### _indrek_
-- TryBots separate from buildbots (Create different VM-s). [#1504](https://github.com/toggl/toggldesktop/issues/1504)
-- Footer bar (syncing indicator, un-synced entries number) (osx) [#1190](https://github.com/toggl/toggldesktop/issues/1190)
-- Improved help from inside the app. (when typing to feedback form) (osx)
+- _Postboned_ ~~TryBots separate from buildbots (Create different VM-s).~~ [#1504](https://github.com/toggl/toggldesktop/issues/1504)
+- _Postboned_ ~~Footer bar (syncing indicator, un-synced entries number) (osx)~~ [#1190](https://github.com/toggl/toggldesktop/issues/1190)
+- _InProgress_ ~~Improved help from inside the app. (when typing to feedback form) (osx)~~
 
 ##### _tanel_
-- Footer bar (syncing indicator, un-synced entries number) (osx) [#1190](https://github.com/toggl/toggldesktop/issues/1190)
-- First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
+- _Postboned_ ~~Footer bar (syncing indicator, un-synced entries number) (osx)~~ [#1190](https://github.com/toggl/toggldesktop/issues/1190)
+- _Postboned_ ~~user experience prototype on osx. (introducing desktop specific features for new users)~~ [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
 ##### _paul_
 - (wontfix)~~Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)~~
-- First user experience prototype on windows. (introducing desktop specific features for new users)
-- Improved help from inside the app. (when typing to feedback form) (win)
-
+- ~~First user experience prototype on windows. (introducing desktop specific features for new users)~~
+- _InProgress_ ~~Improved help from inside the app. (when typing to feedback form) (win)~~
 
