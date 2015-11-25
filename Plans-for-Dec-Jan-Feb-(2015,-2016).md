@@ -6,6 +6,7 @@
 - Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
 
 ##### _tanel_
+- Guideline to lib development
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
 - Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
 - Implement GA based analytics [#1589](https://github.com/toggl/toggldesktop/issues/1589)
