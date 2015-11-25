@@ -33,6 +33,7 @@
 
 ##### _indrek_
 - TryBots separate from buildbots (Create different VM-s) [#1504](https://github.com/toggl/toggldesktop/issues/1504)
+- Investigate Autotracker and how to upsell it
 
 ##### _tanel_
 - Pomodoro timer into Toggl Desktop (depends on the success of the feature on Toggl Button) (lib) [#1683](https://github.com/toggl/toggldesktop/issues/1683)
