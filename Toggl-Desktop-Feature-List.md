@@ -60,7 +60,8 @@
 * **`osx/win`** Tabbed view
 * **`osx/win/linux`** Record timeline
 * **`osx/win/linux`** Idle detection
-* **`osx`** Default project
+* **`osx/win`** Default project
+* **`win`** Default project with task support
 * **`osx/win`** On top of other windows
 * **`osx/win/linux`** Proxy settings
 * **`osx/win`** Use system Proxy
