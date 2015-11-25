@@ -2,8 +2,8 @@
 
 ##### _indrek_
 - Finish user data dashboards (settings, beta channel users)
-- Gather data about most common support cases about Toggl Desktop
-- Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7)
+- Gather data about most common support cases about Toggl Desktop [#1681](https://github.com/toggl/toggldesktop/issues/1681)
+- Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
 
 ##### _tanel_
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
@@ -18,7 +18,7 @@
 
 ##### _indrek_
 - Look into automating AppStore release (osx) (currently in branch app-store)
-- Improve the way we communicate new features to users (design,)
+- Improve the way we communicate new features to users (design) [#1564](https://github.com/toggl/toggldesktop/issues/1564)
 
 ##### _tanel_
 - Adding duration setting to preferences (osx) [#1675](https://github.com/toggl/toggldesktop/issues/1675)
@@ -32,11 +32,12 @@
 ## February
 
 ##### _indrek_
+- TryBots separate from buildbots (Create different VM-s) [#1504](https://github.com/toggl/toggldesktop/issues/1504)
 
 ##### _tanel_
-- Pomodoro timer into Toggl Desktop (depends on the success of the feature on Toggl Button) (lib)
-- Pomodoro osx UI
+- Pomodoro timer into Toggl Desktop (depends on the success of the feature on Toggl Button) (lib) [#1683](https://github.com/toggl/toggldesktop/issues/1683)
+- Pomodoro osx UI [#1683](https://github.com/toggl/toggldesktop/issues/1683)
 
 ##### _paul_
-- Pomodoro windows UI
+- Pomodoro windows UI [#1683](https://github.com/toggl/toggldesktop/issues/1683)
 
