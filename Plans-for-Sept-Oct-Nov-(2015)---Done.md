@@ -39,13 +39,13 @@
 ## November
 
 ##### _indrek_
-- _Postboned_ ~~TryBots separate from buildbots (Create different VM-s).~~ [#1504](https://github.com/toggl/toggldesktop/issues/1504)
-- _Postboned_ ~~Footer bar (syncing indicator, un-synced entries number) (osx)~~ [#1190](https://github.com/toggl/toggldesktop/issues/1190)
+- _Postponed_ ~~TryBots separate from buildbots (Create different VM-s).~~ [#1504](https://github.com/toggl/toggldesktop/issues/1504)
+- _Postponed_ ~~Footer bar (syncing indicator, un-synced entries number) (osx)~~ [#1190](https://github.com/toggl/toggldesktop/issues/1190)
 - _InProgress_ ~~Improved help from inside the app. (when typing to feedback form) (osx)~~
 
 ##### _tanel_
-- _Postboned_ ~~Footer bar (syncing indicator, un-synced entries number) (osx)~~ [#1190](https://github.com/toggl/toggldesktop/issues/1190)
-- _Postboned_ ~~user experience prototype on osx. (introducing desktop specific features for new users)~~ [#1003](https://github.com/toggl/toggldesktop/issues/1003)
+- _Postponed_ ~~Footer bar (syncing indicator, un-synced entries number) (osx)~~ [#1190](https://github.com/toggl/toggldesktop/issues/1190)
+- _Postponed_ ~~user experience prototype on osx. (introducing desktop specific features for new users)~~ [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
 ##### _paul_
 - (wontfix)~~Windows AppStore [#1541](https://github.com/toggl/toggldesktop/issues/1541)~~
