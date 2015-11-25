@@ -20,6 +20,7 @@
 ##### _indrek_
 - Look into automating AppStore release (osx) (currently in branch app-store)
 - Improve the way we communicate new features to users (design) [#1564](https://github.com/toggl/toggldesktop/issues/1564)
+- Educating users about Toggl Desktop (Special features)
 
 ##### _tanel_
 - Adding duration setting to preferences (osx) [#1675](https://github.com/toggl/toggldesktop/issues/1675)
