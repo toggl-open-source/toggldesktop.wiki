@@ -1,14 +1,14 @@
 ## December
 
 ##### _indrek_
-- Finish user data dashboards (settings, beta channel users)
+- Finish user data dashboards (settings, beta channel users) [#1589](https://github.com/toggl/toggldesktop/issues/1589)
 - Gather data about most common support cases about Toggl Desktop [#1681](https://github.com/toggl/toggldesktop/issues/1681)
 - Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
 
 ##### _tanel_
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
 - Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
-- Create GA based analytics [#1589](https://github.com/toggl/toggldesktop/issues/1589)
+- Implement GA based analytics [#1589](https://github.com/toggl/toggldesktop/issues/1589)
 
 ##### _paul_
 - Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
