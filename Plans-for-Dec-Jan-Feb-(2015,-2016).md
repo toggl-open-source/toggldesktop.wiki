@@ -12,8 +12,9 @@
 - Implement GA based analytics [#1589](https://github.com/toggl/toggldesktop/issues/1589)
 
 ##### _paul_
+- Second OBM experiment [#1697](https://github.com/toggl/toggldesktop/issues/1697)
 - Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
-- Second OBM experiment
+
 
 ## January
 
