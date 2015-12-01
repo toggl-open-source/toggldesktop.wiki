@@ -15,6 +15,7 @@
 - Second OBM experiment [#1697](https://github.com/toggl/toggldesktop/issues/1697)
 - Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
 - Improvements/polish of UI (win) [#1708](https://github.com/toggl/toggldesktop/issues/1708), [#1709](https://github.com/toggl/toggldesktop/issues/1709)
+- Document Windows UI Code [#1711](https://github.com/toggl/toggldesktop/issues/1711)
 
 ## January
 
