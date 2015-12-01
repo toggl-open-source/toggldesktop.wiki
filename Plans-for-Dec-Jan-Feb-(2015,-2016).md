@@ -14,7 +14,7 @@
 ##### _paul_
 - Second OBM experiment [#1697](https://github.com/toggl/toggldesktop/issues/1697)
 - Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
-
+- Improvements/polish of UI (win) [#1708](https://github.com/toggl/toggldesktop/issues/1708), [#1709](https://github.com/toggl/toggldesktop/issues/1709)
 
 ## January
 
@@ -31,6 +31,7 @@
 ##### _paul_
 - Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616)
 - Improve the way we communicate new features to users (win UI) [#1564](https://github.com/toggl/toggldesktop/issues/1564)
+- Experiment with proper mini-timer (win) [#1710](https://github.com/toggl/toggldesktop/issues/1710)
 
 ## February
 
