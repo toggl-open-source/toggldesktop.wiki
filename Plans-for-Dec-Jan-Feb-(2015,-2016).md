@@ -12,7 +12,7 @@
 - Implement GA based analytics [#1589](https://github.com/toggl/toggldesktop/issues/1589)
 
 ##### _paul_
-~~- Second OBM experiment [#1697](https://github.com/toggl/toggldesktop/issues/1697)~~
+- ~~Second OBM experiment [#1697](https://github.com/toggl/toggldesktop/issues/1697)~~
 - Document Windows UI Code [#1711](https://github.com/toggl/toggldesktop/issues/1711)
 - Experiment with proper mini-timer (win) [#1710](https://github.com/toggl/toggldesktop/issues/1710)
 
