@@ -16,6 +16,7 @@
 - Document Windows UI Code [#1711](https://github.com/toggl/toggldesktop/issues/1711)
 - Experiment with proper mini-timer (win) [#1710](https://github.com/toggl/toggldesktop/issues/1710)
 
+
 - Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
 - Improvements/polish of UI (win) [#1708](https://github.com/toggl/toggldesktop/issues/1708), [#1709](https://github.com/toggl/toggldesktop/issues/1709)
 
