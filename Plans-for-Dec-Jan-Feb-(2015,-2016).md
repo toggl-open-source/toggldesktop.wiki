@@ -7,6 +7,7 @@
 - Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
 
 ##### _tanel_
+- ~~Adding duration setting to preferences (osx) [#1675](https://github.com/toggl/toggldesktop/issues/1675)~~
 - Guideline to lib development
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
 - Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
@@ -26,7 +27,6 @@
 - Educating users about Toggl Desktop (Special features)
 
 ##### _tanel_
-- Adding duration setting to preferences (osx) [#1675](https://github.com/toggl/toggldesktop/issues/1675)
 - Syncing indicator, un-synced entries number (needs design) (osx) [#1190](https://github.com/toggl/toggldesktop/issues/1190)
 - First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
