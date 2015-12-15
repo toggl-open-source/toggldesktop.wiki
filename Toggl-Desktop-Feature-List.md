@@ -32,6 +32,7 @@
 * **`win`** Grouping in autocomplete
 * **`osx/win`** Delete selected project with 'x'
 * **`osx/win`** Billable and Tags icon
+* **`win`** Collapsable tasks in autocomplete
 
 ### Time entry listing
 
