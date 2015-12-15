@@ -8,7 +8,7 @@
 
 ##### _tanel_
 - ~~Adding duration setting to preferences (osx) [#1675](https://github.com/toggl/toggldesktop/issues/1675)~~
-- Guideline to lib development
+- Guideline to lib development [#1738](https://github.com/toggl/toggldesktop/issues/1738)
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
 - Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
 
@@ -31,7 +31,7 @@
 - First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
 ##### _paul_
-- Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) `Needs lib`
+- Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) **`Needs lib`**
 - Improve the way we communicate new features to users (win UI) [#1564] (https://github.com/toggl/toggldesktop/issues/1564) **`Needs lib`**
 
 
@@ -43,8 +43,8 @@
 
 ##### _tanel_
 - Pomodoro timer into Toggl Desktop (depends on the success of the feature on Toggl Button) (lib) [#1683](https://github.com/toggl/toggldesktop/issues/1683)
-- Pomodoro osx UI [#1683](https://github.com/toggl/toggldesktop/issues/1683)
+- Pomodoro osx UI [#1683](https://github.com/toggl/toggldesktop/issues/1683) **`Needs lib`**
 
 ##### _paul_
-- Pomodoro windows UI [#1683](https://github.com/toggl/toggldesktop/issues/1683)
+- Pomodoro windows UI [#1683](https://github.com/toggl/toggldesktop/issues/1683) **`Needs lib`**
 
