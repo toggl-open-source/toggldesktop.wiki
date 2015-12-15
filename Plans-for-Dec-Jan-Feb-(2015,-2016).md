@@ -32,7 +32,7 @@
 
 ##### _paul_
 - Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) `Needs lib`
-- Improve the way we communicate new features to users (win UI) [#1564] (https://github.com/toggl/toggldesktop/issues/1564) `**Needs lib**`
+- Improve the way we communicate new features to users (win UI) [#1564] (https://github.com/toggl/toggldesktop/issues/1564) **`Needs lib`**
 
 
 ## February
