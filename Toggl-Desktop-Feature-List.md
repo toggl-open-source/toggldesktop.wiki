@@ -10,6 +10,7 @@
 * **`win`** Toggl icon in header opens up toggl.com
 * **`osx/win/linux`** Show logged in account in tray icon menu/menubar icon menu
 * **`osx`** Show timer in menubar
+* **`osx`** Show project name in menubar
 * **`osx/win/linux`** Tray/Menu bar icon
 * **`win`** Syncing indicator
 * **`win`** Show number of Un-synced entries
@@ -40,7 +41,7 @@
 * **`osx/win/linux`** Show project name in color
 * **`osx/win/linux`** Tooltips
 * **`osx/win/linux`** Show start-stop time in duration tooltip
-* **``** Show which entries have not synced
+* **`osx/win`** Show which entries have not synced
 
 ## Edit view
 
@@ -54,6 +55,7 @@
 
 * **`osx/win`** Add new tags
 * **`osx/win`** Delete tags entries with keyboard
+* **`osx/win`** Select tags from selection
 
 ## Preferences view
 
@@ -61,14 +63,14 @@
 * **`osx/win/linux`** Record timeline
 * **`osx/win/linux`** Idle detection
 * **`osx/win`** Default project
-* **`win`** Default project with task support
+* **`osx/win`** Default project with task support
 * **`osx/win`** On top of other windows
 * **`osx/win/linux`** Proxy settings
 * **`osx/win`** Use system Proxy
 * **`osx/win`** Autotracker
 * **`osx/win/linux`** Tracking reminder
 * **`osx/win`** Tracking reminder days and hours selection
-
+* **`osx/win`** Start time edit setting (update duration or end time)
 
 ## About view
 
@@ -76,10 +78,11 @@
 * **`osx/win`** Show link to changelog
 * **`osx/win/linux`** Show Downloading status (Started/Finished)
 * **`osx/win/linux`** Channel select
-* **`win`** Show notification and "Restart" button when update is downloaded and ready to be installed
+* **`osx/win`** Show notification and "Restart" button when update is downloaded and ready to be installed
 
 ## Feedback view
 
 * **`osx/win/linux`** Send log files with feedback
-* **`osx/win/"linux"`** Send feedback while not logged in
+* **`osx/win/linux`** Send settings.json with feedback
+* **`osx/win/linux?`** Send feedback while not logged in
 * **`osx/win/linux`** Add attachment to feedback
