@@ -31,8 +31,8 @@
 - First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 
 ##### _paul_
-- Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616)
-- Improve the way we communicate new features to users (win UI) [#1564](https://github.com/toggl/toggldesktop/issues/1564)
+- Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) `Needs LIB`
+- Improve the way we communicate new features to users (win UI) [#1564] (https://github.com/toggl/toggldesktop/issues/1564) `Needs LIB`
 
 
 ## February
