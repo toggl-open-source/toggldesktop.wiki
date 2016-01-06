@@ -33,8 +33,8 @@
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
 
 ##### _paul_
-- Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) **`Needs lib`**
 - Improve the way we communicate new features to users (design) [#1564](https://github.com/toggl/toggldesktop/issues/1564)
+- Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) **`Needs lib`**
 
 ## Future
 - Look into automating AppStore release (osx) (currently in branch app-store)
