@@ -13,7 +13,6 @@
 - ~~Document Windows UI Code [#1711](https://github.com/toggl/toggldesktop/issues/1711)~~
 - Experiment with proper mini-timer (win) [#1710](https://github.com/toggl/toggldesktop/issues/1710)
 - ~~Improvements/polish of UI (win)[#1708](https://github.com/toggl/toggldesktop/issues/1708), [#1709](https://github.com/toggl/toggldesktop/issues/1709)~~
-- Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
 
 ## January
 
@@ -37,9 +36,10 @@
 - Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) **`Needs lib`**
 
 ## Future
+- Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
+- Improved help from inside the app. (when typing to feedback form) (win) [#1618](https://github.com/toggl/toggldesktop/issues/1618)
 - Look into automating AppStore release (osx) (currently in branch app-store)
 - Educating users about Toggl Desktop (Special features)
-- Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
 - Syncing indicator, un-synced entries number (needs design) (osx) [#1190](https://github.com/toggl/toggldesktop/issues/1190)
 - First user experience prototype on osx. (introducing desktop specific features for new users) [#1003](https://github.com/toggl/toggldesktop/issues/1003)
 - TryBots separate from buildbots (Create different VM-s) [#1504](https://github.com/toggl/toggldesktop/issues/1504)
