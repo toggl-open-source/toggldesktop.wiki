@@ -1,6 +1,15 @@
 Welcome to the Toggl Desktop wiki!
 
-Here we will share development roadmap(s) of Toggl Desktop
+## Development Roadmaps
 
 * [Plans for Sept, Oct, Nov (2015)](https://github.com/toggl/toggldesktop/wiki/Plans-for-Sept-Oct-Nov-(2015)---Done)  - _Done_
 * [Plans for Dec Jan Feb (2015,2016)](https://github.com/toggl/toggldesktop/wiki/Plans-for-Dec-Jan-Feb-(2015,-2016))
+
+## Articles
+
+* [Toggl Desktop Feature List](https://github.com/toggl/toggldesktop/wiki/Toggl-Desktop-Feature-List)
+* [Building Toggl Desktop from source for usage with live servers](https://github.com/toggl/toggldesktop/wiki/Building-Toggl-Desktop-from-source-for-usage-with-live-servers)
+
+## Think tank
+
+* [Github Releases and Downloads - Ideas](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas)
