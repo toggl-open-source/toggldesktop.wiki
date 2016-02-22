@@ -17,6 +17,7 @@
 * !!**`osx/win/linux`** Offline login (if user has logged in at least once while online)
 * **`osx/win`** Paste starts entry with clipboard text
 * **`win`** First user tutorial
+* **`osx/win`** Pomodoro Timer
 
 ## Login view
 
@@ -43,6 +44,9 @@
 * **`osx/win/linux`** Tooltips
 * **`osx/win/linux`** Show start-stop time in duration tooltip
 * **`osx/win`** Show which entries have not synced
+* **`win`** Collapsible days
+* **`win`** Context menu to collapse/uncollapse all days
+* **`win`** Drag and drop entries between days
 
 ## Edit view
 
@@ -50,7 +54,7 @@
 
 * **`osx/win`** Add client
 * **`osx/win`** Select workspace
-* **`win`** Select color when adding project
+* **`osx/win`** Select color when adding project
 
 ### Add tags
 
@@ -61,6 +65,7 @@
 ## Preferences view
 
 * **`osx/win`** Tabbed view
+* **`osx/win`** Pomodoro Timer
 * **`osx/win/linux`** Record timeline
 * **`osx/win/linux`** Idle detection
 * **`osx/win`** Default project
