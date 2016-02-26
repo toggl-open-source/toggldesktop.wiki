@@ -46,7 +46,7 @@
 * **`osx/win`** Show which entries have not synced
 * **`win`** Collapsible days
 * **`win`** Context menu to collapse/uncollapse all days
-* **`win`** Drag and drop entries between days
+* **`osx/win`** Drag and drop entries between days
 
 ## Edit view
 
