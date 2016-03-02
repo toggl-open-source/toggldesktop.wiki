@@ -30,8 +30,8 @@
 - Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
 
 ##### _paul_
-- Business support [Milestone](https://github.com/toggl/toggldesktop/milestones/Milestone%20%23XXX%20-%20It's%20all%20Business)
-- Load more Button [Milestone](https://github.com/toggl/toggldesktop/milestones/Milestone%20%2357%20-%20Load%20more%20button)
+- ~~Business support [Milestone](https://github.com/toggl/toggldesktop/milestones/Milestone%20%23XXX%20-%20It's%20all%20Business)~~
+- ~~Load more Button [Milestone](https://github.com/toggl/toggldesktop/milestones/Milestone%20%2357%20-%20Load%20more%20button)~~
 
 ## Future
 - Rework Improved help logic ( creating *Desktop Faq* article to KB with all the most popular questions about TD7) [#1682](https://github.com/toggl/toggldesktop/issues/1682)
