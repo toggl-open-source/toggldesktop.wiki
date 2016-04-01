@@ -17,7 +17,7 @@
 ## January
 
 ##### _indrek_
-- Guideline to lib development [#1738](https://github.com/toggl/toggldesktop/issues/1738)
+- ~~Guideline to lib development [#1738](https://github.com/toggl/toggldesktop/issues/1738) V1 done~~
 - ~~Pomodoro timer into Toggl Desktop (depends on the success of the feature on Toggl Button) (lib) [#1683](https://github.com/toggl/toggldesktop/issues/1683)~~
 - ~~Pomodoro osx UI [#1683](https://github.com/toggl/toggldesktop/issues/1683) **`Needs lib`**~~
 
@@ -25,9 +25,6 @@
 - ~~Pomodoro windows UI [#1683](https://github.com/toggl/toggldesktop/issues/1683) **`Needs lib`**~~
 
 ## February
-
-##### _indrek_
-- Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
 
 ##### _paul_
 - ~~Business support [Milestone](https://github.com/toggl/toggldesktop/milestones/Milestone%20%23XXX%20-%20It's%20all%20Business)~~
@@ -46,4 +43,4 @@
 - Improve the way we communicate new features to users (design) [#1564](https://github.com/toggl/toggldesktop/issues/1564)
 - Timeline UI for windows [#1616](https://github.com/toggl/toggldesktop/issues/1616) **`Needs lib`**
 - Finish Releases [Github migration](https://github.com/toggl/toggldesktop/wiki/Github-releases-and-downloads:-ideas), [#1611](https://github.com/toggl/toggldesktop/issues/1611)
-
+- Finish Timeline UI Prototype (osx) [#1425](https://github.com/toggl/toggldesktop/issues/1425)
