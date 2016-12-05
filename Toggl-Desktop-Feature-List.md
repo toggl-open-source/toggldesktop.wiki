@@ -1,6 +1,6 @@
 ## General
 
-* **`osx/win`** Global keyboard shortcuts
+* **`osx/win/linux`** Global keyboard shortcuts
 * **`osx/win/linux`** Keyboard shortcuts to start/stop/continue
 * **`osx/win`** Keyboard keys to move around the app
 * **`osx/win/"linux"`** Send feedback while not logged in
@@ -17,7 +17,8 @@
 * !!**`osx/win/linux`** Offline login (if user has logged in at least once while online)
 * **`osx/win`** Paste starts entry with clipboard text
 * **`win`** First user tutorial
-* **`osx/win`** Pomodoro Timer
+* **`osx/win/linux`** Pomodoro Timer
+* **`osx/win/linux`** Pomodoro Break Timer
 
 ## Login view
 
@@ -43,29 +44,31 @@
 * **`osx/win/linux`** Show project name in color
 * **`osx/win/linux`** Tooltips
 * **`osx/win/linux`** Show start-stop time in duration tooltip
-* **`osx/win`** Show which entries have not synced
+* **`osx/win/linux`** Show which entries have not synced
 * **`win`** Collapsible days
 * **`win`** Context menu to collapse/uncollapse all days
 * **`osx/win`** Drag and drop entries between days
+* **`osx/linux`** Grouped time entries support
 
 ## Edit view
 
 ### Add project form
 
-* **`osx/win`** Add client
-* **`osx/win`** Select workspace
-* **`osx/win`** Select color when adding project
+* **`osx/win/linux`** Add client
+* **`osx/win/linux`** Select workspace
+* **`osx/win/linux`** Select color when adding project
 
 ### Add tags
 
 * **`osx/win`** Add new tags
 * **`osx/win`** Delete tags entries with keyboard
-* **`osx/win`** Select tags from selection
+* **`osx/win/linux`** Select tags from selection
 
 ## Preferences view
 
 * **`osx/win`** Tabbed view
-* **`osx/win`** Pomodoro Timer
+* **`osx/win/linux`** Pomodoro Timer
+* **`osx/win/linux`** Pomodoro Break Timer
 * **`osx/win/linux`** Record timeline
 * **`osx/win/linux`** Idle detection
 * **`osx/win`** Default project
@@ -82,7 +85,7 @@
 
 * **`osx/win`** Show link to github repo
 * **`osx/win`** Show link to changelog
-* **`osx/win/linux`** Show Downloading status (Started/Finished)
+* **`osx/win`** Show Downloading status (Started/Finished)
 * **`osx/win/linux`** Channel select
 * **`osx/win`** Show notification and "Restart" button when update is downloaded and ready to be installed
 
