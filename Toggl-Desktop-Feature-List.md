@@ -19,6 +19,7 @@
 * **`win`** First user tutorial
 * **`osx/win/linux`** Pomodoro Timer
 * **`osx/win/linux`** Pomodoro Break Timer
+* **`linux`** Start app in background (use `-b, --background` command line arguments example: `./TogglDesktop.sh -b`)
 
 ## Login view
 
@@ -48,7 +49,9 @@
 * **`win`** Collapsible days
 * **`win`** Context menu to collapse/uncollapse all days
 * **`osx/win`** Drag and drop entries between days
-* **`osx/linux`** Grouped time entries support
+* **`osx/win/linux`** Group similar time entries
+* **`osx/win/linux`** Load more Button
+* **`osx/win/linux`** Show unsynced icon if entry fails to sync
 
 ## Edit view
 
