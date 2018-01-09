@@ -4,17 +4,19 @@ The apps on all platforms are created so that when building they all build the a
 
 ## OS X
 
-On OS X you have to change the _KopsikEnvironment_ variable in the `src/ui/osx/TogglDesktop/test2/TogglDesktop-Info.plist` file. Replace `development` with `production` before building the app and you are good to go.
+On OS X you have to change the _KopsikEnvironment_ variable in the `src/ui/osx/TogglDesktop/test2/TogglDesktop-Info.plist` file. Replace `development` with `production` before building.
 
-Also remove these lines from the beginning of `src/context.cc` 
+and
+
+Remove these lines from the beginning of `src/context.cc` 
 ```
     urls::SetUseStagingAsBackend(
         app_version.find("7.0.0") != std::string::npos);
 ```
 
-**To disable updates checks to the following**
+**Disabling updates checks**
 
-Nothing special needed, the updater is disabled by default.
+Nothing special is needed, the updater is disabled by default in development.
 
 
 ## Windows
