@@ -1,0 +1,33 @@
+When using local proxy it can be that Toggl Desktop is not working properly as it can't identify the SSL certificate. To fix this issue you can ad your local SSL cert info to the app cert file and everything works as expected.
+
+## Windows
+
+Add your local cert info to `cacert.pem` file located in the Toggl Desktop app folder.
+
+```
+C:\Users\<username>\AppData\Local\TogglDesktop\cacert.pem
+```
+
+## MacOS
+
+Add your local cert info to `cacert.pem` file located in the Toggl Desktop app folder.
+
+```
+/Applications/TogglDesktop.app/Contents/Resources/cacert.pem
+```
+
+## Linux
+
+Add your local cert info to `cacert.pem` file located:
+
+wherever you unpacked the `tar.gz` file.
+
+or in case you used the `deb` file
+
+```
+/opt/toggldesktop/cacert.pem
+``` 
+
+
+After adding the cert info to the cacert file the certificate is identified by Toggl Desktop and the app will be able to connect to Toggl servers without a problem.
+
