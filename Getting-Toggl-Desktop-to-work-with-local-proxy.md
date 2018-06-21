@@ -1,4 +1,6 @@
-When using local proxy it can be that Toggl Desktop is not working properly as it can't identify the SSL certificate. To fix this issue you can ad your local SSL cert info to the app cert file and everything works as expected.
+**Please note that this method can make the app open to man-in-the-middle attacks and should only be done if you know what you are doing and are sure that the certificate is valid**
+
+When using a local proxy it can be that Toggl Desktop is not working properly as it can't identify the SSL certificate. To fix this issue you can add your local SSL certificate info to the app cert file and everything works as expected.
 
 ## Windows
 
