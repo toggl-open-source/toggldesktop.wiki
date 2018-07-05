@@ -4,7 +4,7 @@ When using a local proxy it can be that Toggl Desktop is not working properly as
 
 ## Windows
 
-Add your local cert info to `cacert.pem` file located in the Toggl Desktop app folder.
+Add your local cert info (copy the content of the cert) to the end of `cacert.pem` file located in the Toggl Desktop app folder.
 
 ```
 C:\Users\<username>\AppData\Local\TogglDesktop\cacert.pem
@@ -12,7 +12,7 @@ C:\Users\<username>\AppData\Local\TogglDesktop\cacert.pem
 
 ## MacOS
 
-Add your local cert info to `cacert.pem` file located in the Toggl Desktop app folder.
+Add your local cert info (copy the content of the cert) to the end of `cacert.pem` file located in the Toggl Desktop app folder.
 
 ```
 /Applications/TogglDesktop.app/Contents/Resources/cacert.pem
@@ -20,7 +20,7 @@ Add your local cert info to `cacert.pem` file located in the Toggl Desktop app f
 
 ## Linux
 
-Add your local cert info to `cacert.pem` file located:
+Add your local cert info (copy the content of the cert) to the end of `cacert.pem` file located:
 
 wherever you unpacked the `tar.gz` file.
 
@@ -31,5 +31,5 @@ or in case you used the `deb` file
 ``` 
 
 
-After adding the cert info to the cacert file the certificate is identified by Toggl Desktop and the app will be able to connect to Toggl servers without a problem.
+After adding the cert info to the `cacert.pem` file, the certificate is identified by Toggl Desktop and the app will be able to connect to Toggl servers without a problem.
 
