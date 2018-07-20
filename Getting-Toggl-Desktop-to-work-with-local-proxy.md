@@ -4,6 +4,16 @@ When using a local proxy it can be that Toggl Desktop is not working properly as
 
 ## Windows
 
+### Getting the proxy cert file
+If you have the proxy cert installed you can export it from the cert manager.
+- open command line (usually by selecting "Run" from start menu
+- type in `certmgr.msc`
+- Look up your needed cert (there is a "Find Certificates" in the Action menu
+- Export cert (.CER file with base64 encoding)
+
+If the cert is not installed you have to contact the person who set up the proxy and ask them for the cert file.
+
+### Copy cert data
 Add your local cert info (copy the content of the cert) to the end of `cacert.pem` file located in the Toggl Desktop app folder.
 
 ```
@@ -12,6 +22,10 @@ C:\Users\<username>\AppData\Local\TogglDesktop\cacert.pem
 
 ## MacOS
 
+### Getting the proxy cert file
+If you have the proxy cert installed you can export it from the Keymanager. Just open up the Keymanager search for your cert and drag and drop it to where ever you need
+
+### Copy cert data
 Add your local cert info (copy the content of the cert) to the end of `cacert.pem` file located in the Toggl Desktop app folder.
 
 ```
