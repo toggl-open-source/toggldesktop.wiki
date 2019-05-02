@@ -43,22 +43,16 @@ update_check_disabled_(false) ==>> update_check_disabled_(true)
 
 ## Linux
 
-On linux you have to change the environment variable in the `TogglDesktop.pro` file. Replace `development` with `production` before building the app and you are good to go.
+Both setting the app to use the production servers and handling update checks is now done using CMake flags:
 
-This can also be done with one line `sed` command:
+Before compiling, use the following CMake flags:
 
-`sed -i.bak "s/development/production/g" src/ui/linux/TogglDesktop/TogglDesktop.pro`
+- TOGGL_PRODUCTION_BUILD (binary)
+- TOGGL_ALLOW_UPDATE_CHECK (binary)
+- TOGGL_VERSION (string) - not necessary, but good to have
 
-Also remove these lines from the beginning of `src/context.cc` 
-```
-    urls::SetUseStagingAsBackend(
-        app_version.find("7.0.0") != std::string::npos);
-```
-
-**To disable update checks do the following**
-
-Set the default value of `update_check_disabled_` to true in [context.cc](https://github.com/toggl/toggldesktop/blob/master/src/context.cc#L78)
+So your CMake commandline would look like this, for example:
 
 ```
-update_check_disabled_(false) ==>> update_check_disabled_(true)
+cmake .. -DTOGGL_PRODUCTION_BUILD=ON -DTOGGL_ALLOW_UPDATE_CHECK=ON -DTOGGL_VERSION=7.4.410
 ```
