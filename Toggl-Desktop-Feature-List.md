@@ -12,11 +12,11 @@
 * **`osx`** Show timer in menubar
 * **`osx`** Show project name in menubar
 * **`osx/win/linux`** Tray/Menu bar icon
-* **`win`** Syncing indicator
-* **`win`** Show number of Un-synced entries
+* ~**`win`** Syncing indicator~ (removed in the new UI, may be brought back in the future)
+* ~**`win`** Show number of Un-synced entries~ (removed in the new UI, may be brought back in the future)
 * !!**`osx/win/linux`** Offline login (if user has logged in at least once while online)
 * **`osx/win`** Paste starts entry with clipboard text
-* **`win`** First user tutorial
+* **`osx/win`** First user tutorial
 * **`osx/win/linux`** Pomodoro Timer
 * **`osx/win/linux`** Pomodoro Break Timer
 * **`linux`** Start app in background (use `-b, --background` command line arguments example: `./TogglDesktop.sh -b`)
@@ -24,8 +24,8 @@
 ## Login view
 
 * **`osx/win/linux`** Login
-* **`osx/win/linux`** Google Login
-* **`osx/win/linux`** Sign up
+* **`osx/win/linux`** Google Login/Signup
+* **`osx/win/linux`** Signup
  
 ## Main view
 
@@ -48,7 +48,7 @@
 * **`osx/win/linux`** Show which entries have not synced
 * **`win`** Collapsible days
 * **`win`** Context menu to collapse/uncollapse all days
-* **`osx/win`** Drag and drop entries between days
+* **`osx`** Drag and drop entries between days
 * **`osx/win/linux`** Group similar time entries
 * **`osx/win/linux`** Load more Button
 * **`osx/win/linux`** Show unsynced icon if entry fails to sync
@@ -96,5 +96,5 @@
 
 * **`osx/win/linux`** Send log files with feedback
 * **`osx/win/linux`** Send settings.json with feedback
-* **`osx/win/linux?`** Send feedback while not logged in
+* **`osx?/win?/linux?`** Send feedback while not logged in
 * **`osx/win/linux`** Add attachment to feedback
